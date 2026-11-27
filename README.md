@@ -36,7 +36,7 @@
 * **Core Tradecraft:** Pivoted from on-premises supply chain infiltration to identity-centric attacks—leveraging large-scale password spraying (`T1110.003`), rogue OAuth application registrations (`T1098.001`), OAuth token theft (`T1550.001`) `[S4, S5]`, and HTTPS C2 channels blending into legitimate Microsoft Graph API traffic (`T1102`) `[S4]`.
 
 ### 2.3 TTP Evolution Matrix (2020 vs. 2023)
-![APT29 TTP Evolution Comparison](images/01-ttp-evolution-comparison.jpg)
+![APT29 TTP Evolution Comparison](images/01-ttp-evolution-comparison.jpg.png)
 
 ---
 
@@ -59,12 +59,12 @@
 
 * **Impact Scoring & Color Legend:** `High (90) = #ff0000` | `Medium (60) = #ff9933` | `Low (30) = #8ec843`
 
-![MITRE ATT&CK Navigator Heatmap](images/02-attack-navigator-matrix.jpg)
+![MITRE ATT&CK Navigator Heatmap](images/02-attack-navigator-matrix.jpg_n.png)
 
 ### Technique Evidence & Campaign Variants
-![High and Medium Impact Techniques](images/03-attack-techniques-high-med.jpg)
-![Medium Impact Techniques Continued](images/03b-attack-techniques-med.jpg)
-![Low Impact Techniques](images/04-attack-techniques-low.jpg)
+![High and Medium Impact Techniques](images/03-attack-techniques-high-med.jpg_n.png)
+![Medium Impact Techniques Continued](images/03b-attack-techniques-med.jpg.png)
+![Low Impact Techniques](images/04-attack-techniques-low.jpg.png)
 
 ---
 
@@ -74,7 +74,7 @@
 * **Ephemeral:** Short-lived infrastructure valid for days/weeks (rotating C2 IPs).
 * **Poison-prone:** Shared with legitimate traffic; requires behavioral correlation.
 
-![APT29 IoC Appendix](images/05-ioc-appendix.png)
+![APT29 IoC Appendix](images/05-ioc-appendix.png.png)
 
 ---
 
